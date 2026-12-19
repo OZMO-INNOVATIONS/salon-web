@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0A0A0A"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <!-- Crossed Precision Blades -->
+  <path d="M21 15L43 43" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M43 15L21 43" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Precision Pivot Diamond -->
+  <polygon points="32,25.5 35.5,29 32,32.5 28.5,29" fill="#FFFFFF"/>
+  <!-- Balanced Finger Rings -->
+  <circle cx="19" cy="46.5" r="5" stroke="#FFFFFF" stroke-width="2.8"/>
+  <circle cx="45" cy="46.5" r="5" stroke="#FFFFFF" stroke-width="2.8"/>
+  <!-- Editorial Top Accent Bar -->
+  <line x1="25" y1="13" x2="39" y2="13" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
